@@ -1,7 +1,17 @@
+<!doctype html>
+<html lang="tr" dir="ltr">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<meta name="robots" content="noindex, nofollow" />
+<title>404 — DR. Halil Öcalan</title>
+</head>
+<body>
+<link rel="stylesheet" href="/src/rubik.css?v=d8bf8876" />
 <nav>
   <div href="/" class="menu">
     <a href="/" class="website_name"
-      ><img src="/img/logo2.webp?v=pfqwr" width="300" alt="DR. Halil Öcalan Logo"
+      ><img src="/img/logo2.webp?v=54468395" width="300" alt="DR. Halil Öcalan Logo"
     /></a>
   </div>
 </nav>
@@ -44,7 +54,7 @@
   </div>
 </section>
 <style>
-  @import url("https://fonts.googleapis.com/css?family=Barlow+Condensed:300,400,500,600,700,800,900|Barlow:300,400,500,600,700,800,900&display=swap");
+  
 
   .about {
     position: fixed;
@@ -234,7 +244,7 @@
     margin: 0;
     padding: 0;
     height: auto;
-    font-family: "Barlow", sans-serif;
+    font-family: var(--mx-font-sans, Rubik, system-ui, sans-serif);
     background: #695681;
   }
 
@@ -818,9 +828,11 @@
 <script>
   setTimeout(function() {
     var currentPath = window.location.pathname;
-    var rtlLanguages = ['ar', 'he', 'fa']; // RTL diller: Arapça, İbranice, Farsça
+    var rtlLanguages = ['ar', 'fa', 'he', 'ur']; // RTL diller (services/webmaker/langKatalog.js yon:rtl aynası): Arapça, Farsça, İbranice, Urduca
+
     var langMatch = currentPath.match(/^\/([a-z]{2})\//);
     var currentLang = langMatch ? langMatch[1] : '';
+
     if (rtlLanguages.indexOf(currentLang) !== -1) {
       document.documentElement.setAttribute('dir', 'rtl');
     } else {
@@ -833,3 +845,5 @@
     window.location.href = "/";
   }, 5000);
 </script>
+</body>
+</html>

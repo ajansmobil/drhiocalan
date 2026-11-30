@@ -1,0 +1,9 @@
+# webmaker — slug yönlendirmeleri (kaynak: redirects.json; elle düzenlemeyin)
+/tr/hakkimizda/ /tr/ozgecmis/ 301
+/en/hakkimizda/ /en/ozgecmis/ 301
+/de/hakkimizda/ /de/ozgecmis/ 301
+/ar/hakkimizda/ /ar/ozgecmis/ 301
+/tr/urunler/ /tr/tedaviler-ve-uygulamalar/ 301
+/en/urunler/ /en/tedaviler-ve-uygulamalar/ 301
+/de/urunler/ /de/tedaviler-ve-uygulamalar/ 301
+/ar/urunler/ /ar/tedaviler-ve-uygulamalar/ 301

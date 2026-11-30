@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
-        xmlns:xhtml="http://www.w3.org/1999/xhtml">
+        xmlns:xhtml="http://www.w3.org/1999/xhtml"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
     <url>
         <loc>https://drhiocalan.com/</loc>
         <xhtml:link rel="alternate" hreflang="tr" href="https://drhiocalan.com/tr/" />
@@ -8,7 +9,7 @@
         <xhtml:link rel="alternate" hreflang="de" href="https://drhiocalan.com/de/" />
         <xhtml:link rel="alternate" hreflang="ar" href="https://drhiocalan.com/ar/" />
         <xhtml:link rel="alternate" hreflang="x-default" href="https://drhiocalan.com/tr/" />
-        <lastmod>2026-06-17</lastmod>
+        <lastmod>2026-09-15</lastmod>
         <changefreq>weekly</changefreq>
         <priority>1.0</priority>
     </url>
@@ -19,7 +20,7 @@
         <xhtml:link rel="alternate" hreflang="de" href="https://drhiocalan.com/de/" />
         <xhtml:link rel="alternate" hreflang="ar" href="https://drhiocalan.com/ar/" />
         <xhtml:link rel="alternate" hreflang="x-default" href="https://drhiocalan.com/tr/" />
-        <lastmod>2026-06-17</lastmod>
+        <lastmod>2026-09-15</lastmod>
         <changefreq>weekly</changefreq>
         <priority>1.0</priority>
     </url>
@@ -30,7 +31,7 @@
         <xhtml:link rel="alternate" hreflang="de" href="https://drhiocalan.com/de/" />
         <xhtml:link rel="alternate" hreflang="ar" href="https://drhiocalan.com/ar/" />
         <xhtml:link rel="alternate" hreflang="x-default" href="https://drhiocalan.com/tr/" />
-        <lastmod>2026-06-17</lastmod>
+        <lastmod>2026-09-15</lastmod>
         <changefreq>weekly</changefreq>
         <priority>1.0</priority>
     </url>
@@ -41,7 +42,7 @@
         <xhtml:link rel="alternate" hreflang="de" href="https://drhiocalan.com/de/" />
         <xhtml:link rel="alternate" hreflang="ar" href="https://drhiocalan.com/ar/" />
         <xhtml:link rel="alternate" hreflang="x-default" href="https://drhiocalan.com/tr/" />
-        <lastmod>2026-06-17</lastmod>
+        <lastmod>2026-09-15</lastmod>
         <changefreq>weekly</changefreq>
         <priority>1.0</priority>
     </url>
@@ -52,7 +53,7 @@
         <xhtml:link rel="alternate" hreflang="de" href="https://drhiocalan.com/de/" />
         <xhtml:link rel="alternate" hreflang="ar" href="https://drhiocalan.com/ar/" />
         <xhtml:link rel="alternate" hreflang="x-default" href="https://drhiocalan.com/tr/" />
-        <lastmod>2026-06-17</lastmod>
+        <lastmod>2026-09-15</lastmod>
         <changefreq>weekly</changefreq>
         <priority>1.0</priority>
     </url>
@@ -63,7 +64,7 @@
         <xhtml:link rel="alternate" hreflang="de" href="https://drhiocalan.com/de/ozgecmis/" />
         <xhtml:link rel="alternate" hreflang="ar" href="https://drhiocalan.com/ar/ozgecmis/" />
         <xhtml:link rel="alternate" hreflang="x-default" href="https://drhiocalan.com/tr/ozgecmis/" />
-        <lastmod>2026-06-17</lastmod>
+        <lastmod>2026-11-30</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.8</priority>
     </url>
@@ -74,7 +75,7 @@
         <xhtml:link rel="alternate" hreflang="de" href="https://drhiocalan.com/de/ozgecmis/" />
         <xhtml:link rel="alternate" hreflang="ar" href="https://drhiocalan.com/ar/ozgecmis/" />
         <xhtml:link rel="alternate" hreflang="x-default" href="https://drhiocalan.com/tr/ozgecmis/" />
-        <lastmod>2026-06-17</lastmod>
+        <lastmod>2026-11-30</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.8</priority>
     </url>
@@ -85,7 +86,7 @@
         <xhtml:link rel="alternate" hreflang="de" href="https://drhiocalan.com/de/ozgecmis/" />
         <xhtml:link rel="alternate" hreflang="ar" href="https://drhiocalan.com/ar/ozgecmis/" />
         <xhtml:link rel="alternate" hreflang="x-default" href="https://drhiocalan.com/tr/ozgecmis/" />
-        <lastmod>2026-06-17</lastmod>
+        <lastmod>2026-11-30</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.8</priority>
     </url>
@@ -96,7 +97,7 @@
         <xhtml:link rel="alternate" hreflang="de" href="https://drhiocalan.com/de/ozgecmis/" />
         <xhtml:link rel="alternate" hreflang="ar" href="https://drhiocalan.com/ar/ozgecmis/" />
         <xhtml:link rel="alternate" hreflang="x-default" href="https://drhiocalan.com/tr/ozgecmis/" />
-        <lastmod>2026-06-17</lastmod>
+        <lastmod>2026-11-30</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.8</priority>
     </url>
@@ -107,7 +108,7 @@
         <xhtml:link rel="alternate" hreflang="de" href="https://drhiocalan.com/de/tedaviler-ve-uygulamalar/" />
         <xhtml:link rel="alternate" hreflang="ar" href="https://drhiocalan.com/ar/tedaviler-ve-uygulamalar/" />
         <xhtml:link rel="alternate" hreflang="x-default" href="https://drhiocalan.com/tr/tedaviler-ve-uygulamalar/" />
-        <lastmod>2026-06-17</lastmod>
+        <lastmod>2026-06-06</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.8</priority>
     </url>
@@ -118,7 +119,7 @@
         <xhtml:link rel="alternate" hreflang="de" href="https://drhiocalan.com/de/tedaviler-ve-uygulamalar/" />
         <xhtml:link rel="alternate" hreflang="ar" href="https://drhiocalan.com/ar/tedaviler-ve-uygulamalar/" />
         <xhtml:link rel="alternate" hreflang="x-default" href="https://drhiocalan.com/tr/tedaviler-ve-uygulamalar/" />
-        <lastmod>2026-06-17</lastmod>
+        <lastmod>2026-06-06</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.8</priority>
     </url>
@@ -129,7 +130,7 @@
         <xhtml:link rel="alternate" hreflang="de" href="https://drhiocalan.com/de/tedaviler-ve-uygulamalar/" />
         <xhtml:link rel="alternate" hreflang="ar" href="https://drhiocalan.com/ar/tedaviler-ve-uygulamalar/" />
         <xhtml:link rel="alternate" hreflang="x-default" href="https://drhiocalan.com/tr/tedaviler-ve-uygulamalar/" />
-        <lastmod>2026-06-17</lastmod>
+        <lastmod>2026-06-06</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.8</priority>
     </url>
@@ -140,7 +141,7 @@
         <xhtml:link rel="alternate" hreflang="de" href="https://drhiocalan.com/de/tedaviler-ve-uygulamalar/" />
         <xhtml:link rel="alternate" hreflang="ar" href="https://drhiocalan.com/ar/tedaviler-ve-uygulamalar/" />
         <xhtml:link rel="alternate" hreflang="x-default" href="https://drhiocalan.com/tr/tedaviler-ve-uygulamalar/" />
-        <lastmod>2026-06-17</lastmod>
+        <lastmod>2026-06-06</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.8</priority>
     </url>
@@ -151,7 +152,7 @@
         <xhtml:link rel="alternate" hreflang="de" href="https://drhiocalan.com/de/iletisim/" />
         <xhtml:link rel="alternate" hreflang="ar" href="https://drhiocalan.com/ar/iletisim/" />
         <xhtml:link rel="alternate" hreflang="x-default" href="https://drhiocalan.com/tr/iletisim/" />
-        <lastmod>2026-06-17</lastmod>
+        <lastmod>2026-06-06</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.8</priority>
     </url>
@@ -162,7 +163,7 @@
         <xhtml:link rel="alternate" hreflang="de" href="https://drhiocalan.com/de/iletisim/" />
         <xhtml:link rel="alternate" hreflang="ar" href="https://drhiocalan.com/ar/iletisim/" />
         <xhtml:link rel="alternate" hreflang="x-default" href="https://drhiocalan.com/tr/iletisim/" />
-        <lastmod>2026-06-17</lastmod>
+        <lastmod>2026-06-06</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.8</priority>
     </url>
@@ -173,7 +174,7 @@
         <xhtml:link rel="alternate" hreflang="de" href="https://drhiocalan.com/de/iletisim/" />
         <xhtml:link rel="alternate" hreflang="ar" href="https://drhiocalan.com/ar/iletisim/" />
         <xhtml:link rel="alternate" hreflang="x-default" href="https://drhiocalan.com/tr/iletisim/" />
-        <lastmod>2026-06-17</lastmod>
+        <lastmod>2026-06-06</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.8</priority>
     </url>
@@ -184,7 +185,7 @@
         <xhtml:link rel="alternate" hreflang="de" href="https://drhiocalan.com/de/iletisim/" />
         <xhtml:link rel="alternate" hreflang="ar" href="https://drhiocalan.com/ar/iletisim/" />
         <xhtml:link rel="alternate" hreflang="x-default" href="https://drhiocalan.com/tr/iletisim/" />
-        <lastmod>2026-06-17</lastmod>
+        <lastmod>2026-06-06</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.8</priority>
     </url>
@@ -195,7 +196,11 @@
         <xhtml:link rel="alternate" hreflang="de" href="https://drhiocalan.com/de/travma-cerrahisi/" />
         <xhtml:link rel="alternate" hreflang="ar" href="https://drhiocalan.com/ar/travma-cerrahisi/" />
         <xhtml:link rel="alternate" hreflang="x-default" href="https://drhiocalan.com/tr/travma-cerrahisi/" />
-        <lastmod>2026-06-17</lastmod>
+        <image:image>
+            <image:loc>https://drhiocalan.com/page/travma-cerrahisi/kart.webp</image:loc>
+            <image:title>Travma Cerrahisi</image:title>
+        </image:image>
+        <lastmod>2026-11-30</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.8</priority>
     </url>
@@ -206,7 +211,11 @@
         <xhtml:link rel="alternate" hreflang="de" href="https://drhiocalan.com/de/travma-cerrahisi/" />
         <xhtml:link rel="alternate" hreflang="ar" href="https://drhiocalan.com/ar/travma-cerrahisi/" />
         <xhtml:link rel="alternate" hreflang="x-default" href="https://drhiocalan.com/tr/travma-cerrahisi/" />
-        <lastmod>2026-06-17</lastmod>
+        <image:image>
+            <image:loc>https://drhiocalan.com/page/travma-cerrahisi/kart.webp</image:loc>
+            <image:title>Trauma Surgery</image:title>
+        </image:image>
+        <lastmod>2026-11-30</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.8</priority>
     </url>
@@ -217,7 +226,11 @@
         <xhtml:link rel="alternate" hreflang="de" href="https://drhiocalan.com/de/travma-cerrahisi/" />
         <xhtml:link rel="alternate" hreflang="ar" href="https://drhiocalan.com/ar/travma-cerrahisi/" />
         <xhtml:link rel="alternate" hreflang="x-default" href="https://drhiocalan.com/tr/travma-cerrahisi/" />
-        <lastmod>2026-06-17</lastmod>
+        <image:image>
+            <image:loc>https://drhiocalan.com/page/travma-cerrahisi/kart.webp</image:loc>
+            <image:title>Unfallchirurgie</image:title>
+        </image:image>
+        <lastmod>2026-11-30</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.8</priority>
     </url>
@@ -228,7 +241,11 @@
         <xhtml:link rel="alternate" hreflang="de" href="https://drhiocalan.com/de/travma-cerrahisi/" />
         <xhtml:link rel="alternate" hreflang="ar" href="https://drhiocalan.com/ar/travma-cerrahisi/" />
         <xhtml:link rel="alternate" hreflang="x-default" href="https://drhiocalan.com/tr/travma-cerrahisi/" />
-        <lastmod>2026-06-17</lastmod>
+        <image:image>
+            <image:loc>https://drhiocalan.com/page/travma-cerrahisi/kart.webp</image:loc>
+            <image:title>جراحة الصدمات</image:title>
+        </image:image>
+        <lastmod>2026-11-30</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.8</priority>
     </url>
@@ -239,7 +256,11 @@
         <xhtml:link rel="alternate" hreflang="de" href="https://drhiocalan.com/de/el-cerrahisi-ve-mikrocerrahi/" />
         <xhtml:link rel="alternate" hreflang="ar" href="https://drhiocalan.com/ar/el-cerrahisi-ve-mikrocerrahi/" />
         <xhtml:link rel="alternate" hreflang="x-default" href="https://drhiocalan.com/tr/el-cerrahisi-ve-mikrocerrahi/" />
-        <lastmod>2026-06-17</lastmod>
+        <image:image>
+            <image:loc>https://drhiocalan.com/page/el-cerrahisi-ve-mikrocerrahi/kart.webp</image:loc>
+            <image:title>El Cerrahisi ve Mikrocerrahi</image:title>
+        </image:image>
+        <lastmod>2026-11-30</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.8</priority>
     </url>
@@ -250,7 +271,11 @@
         <xhtml:link rel="alternate" hreflang="de" href="https://drhiocalan.com/de/el-cerrahisi-ve-mikrocerrahi/" />
         <xhtml:link rel="alternate" hreflang="ar" href="https://drhiocalan.com/ar/el-cerrahisi-ve-mikrocerrahi/" />
         <xhtml:link rel="alternate" hreflang="x-default" href="https://drhiocalan.com/tr/el-cerrahisi-ve-mikrocerrahi/" />
-        <lastmod>2026-06-17</lastmod>
+        <image:image>
+            <image:loc>https://drhiocalan.com/page/el-cerrahisi-ve-mikrocerrahi/kart.webp</image:loc>
+            <image:title>Hand Surgery and Microsurgery</image:title>
+        </image:image>
+        <lastmod>2026-11-30</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.8</priority>
     </url>
@@ -261,7 +286,11 @@
         <xhtml:link rel="alternate" hreflang="de" href="https://drhiocalan.com/de/el-cerrahisi-ve-mikrocerrahi/" />
         <xhtml:link rel="alternate" hreflang="ar" href="https://drhiocalan.com/ar/el-cerrahisi-ve-mikrocerrahi/" />
         <xhtml:link rel="alternate" hreflang="x-default" href="https://drhiocalan.com/tr/el-cerrahisi-ve-mikrocerrahi/" />
-        <lastmod>2026-06-17</lastmod>
+        <image:image>
+            <image:loc>https://drhiocalan.com/page/el-cerrahisi-ve-mikrocerrahi/kart.webp</image:loc>
+            <image:title>Handchirurgie und Mikrochirurgie</image:title>
+        </image:image>
+        <lastmod>2026-11-30</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.8</priority>
     </url>
@@ -272,7 +301,11 @@
         <xhtml:link rel="alternate" hreflang="de" href="https://drhiocalan.com/de/el-cerrahisi-ve-mikrocerrahi/" />
         <xhtml:link rel="alternate" hreflang="ar" href="https://drhiocalan.com/ar/el-cerrahisi-ve-mikrocerrahi/" />
         <xhtml:link rel="alternate" hreflang="x-default" href="https://drhiocalan.com/tr/el-cerrahisi-ve-mikrocerrahi/" />
-        <lastmod>2026-06-17</lastmod>
+        <image:image>
+            <image:loc>https://drhiocalan.com/page/el-cerrahisi-ve-mikrocerrahi/kart.webp</image:loc>
+            <image:title>جراحة اليد والجراحة المجهرية</image:title>
+        </image:image>
+        <lastmod>2026-11-30</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.8</priority>
     </url>
@@ -283,7 +316,11 @@
         <xhtml:link rel="alternate" hreflang="de" href="https://drhiocalan.com/de/spor-cerrahisi/" />
         <xhtml:link rel="alternate" hreflang="ar" href="https://drhiocalan.com/ar/spor-cerrahisi/" />
         <xhtml:link rel="alternate" hreflang="x-default" href="https://drhiocalan.com/tr/spor-cerrahisi/" />
-        <lastmod>2026-06-17</lastmod>
+        <image:image>
+            <image:loc>https://drhiocalan.com/page/spor-cerrahisi/kart.webp</image:loc>
+            <image:title>Spor Cerrahisi</image:title>
+        </image:image>
+        <lastmod>2026-11-30</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.8</priority>
     </url>
@@ -294,7 +331,11 @@
         <xhtml:link rel="alternate" hreflang="de" href="https://drhiocalan.com/de/spor-cerrahisi/" />
         <xhtml:link rel="alternate" hreflang="ar" href="https://drhiocalan.com/ar/spor-cerrahisi/" />
         <xhtml:link rel="alternate" hreflang="x-default" href="https://drhiocalan.com/tr/spor-cerrahisi/" />
-        <lastmod>2026-06-17</lastmod>
+        <image:image>
+            <image:loc>https://drhiocalan.com/page/spor-cerrahisi/kart.webp</image:loc>
+            <image:title>Sports Surgery</image:title>
+        </image:image>
+        <lastmod>2026-11-30</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.8</priority>
     </url>
@@ -305,7 +346,11 @@
         <xhtml:link rel="alternate" hreflang="de" href="https://drhiocalan.com/de/spor-cerrahisi/" />
         <xhtml:link rel="alternate" hreflang="ar" href="https://drhiocalan.com/ar/spor-cerrahisi/" />
         <xhtml:link rel="alternate" hreflang="x-default" href="https://drhiocalan.com/tr/spor-cerrahisi/" />
-        <lastmod>2026-06-17</lastmod>
+        <image:image>
+            <image:loc>https://drhiocalan.com/page/spor-cerrahisi/kart.webp</image:loc>
+            <image:title>Sportchirurgie</image:title>
+        </image:image>
+        <lastmod>2026-11-30</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.8</priority>
     </url>
@@ -316,7 +361,11 @@
         <xhtml:link rel="alternate" hreflang="de" href="https://drhiocalan.com/de/spor-cerrahisi/" />
         <xhtml:link rel="alternate" hreflang="ar" href="https://drhiocalan.com/ar/spor-cerrahisi/" />
         <xhtml:link rel="alternate" hreflang="x-default" href="https://drhiocalan.com/tr/spor-cerrahisi/" />
-        <lastmod>2026-06-17</lastmod>
+        <image:image>
+            <image:loc>https://drhiocalan.com/page/spor-cerrahisi/kart.webp</image:loc>
+            <image:title>جراحة الرياضة</image:title>
+        </image:image>
+        <lastmod>2026-11-30</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.8</priority>
     </url>
@@ -327,7 +376,11 @@
         <xhtml:link rel="alternate" hreflang="de" href="https://drhiocalan.com/de/artroskopi-cerrahisi/" />
         <xhtml:link rel="alternate" hreflang="ar" href="https://drhiocalan.com/ar/artroskopi-cerrahisi/" />
         <xhtml:link rel="alternate" hreflang="x-default" href="https://drhiocalan.com/tr/artroskopi-cerrahisi/" />
-        <lastmod>2026-06-17</lastmod>
+        <image:image>
+            <image:loc>https://drhiocalan.com/page/artroskopi-cerrahisi/kart.webp</image:loc>
+            <image:title>Artroskopi Cerrahisi</image:title>
+        </image:image>
+        <lastmod>2026-11-30</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.8</priority>
     </url>
@@ -338,7 +391,11 @@
         <xhtml:link rel="alternate" hreflang="de" href="https://drhiocalan.com/de/artroskopi-cerrahisi/" />
         <xhtml:link rel="alternate" hreflang="ar" href="https://drhiocalan.com/ar/artroskopi-cerrahisi/" />
         <xhtml:link rel="alternate" hreflang="x-default" href="https://drhiocalan.com/tr/artroskopi-cerrahisi/" />
-        <lastmod>2026-06-17</lastmod>
+        <image:image>
+            <image:loc>https://drhiocalan.com/page/artroskopi-cerrahisi/kart.webp</image:loc>
+            <image:title>Arthroscopy Surgery</image:title>
+        </image:image>
+        <lastmod>2026-11-30</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.8</priority>
     </url>
@@ -349,7 +406,11 @@
         <xhtml:link rel="alternate" hreflang="de" href="https://drhiocalan.com/de/artroskopi-cerrahisi/" />
         <xhtml:link rel="alternate" hreflang="ar" href="https://drhiocalan.com/ar/artroskopi-cerrahisi/" />
         <xhtml:link rel="alternate" hreflang="x-default" href="https://drhiocalan.com/tr/artroskopi-cerrahisi/" />
-        <lastmod>2026-06-17</lastmod>
+        <image:image>
+            <image:loc>https://drhiocalan.com/page/artroskopi-cerrahisi/kart.webp</image:loc>
+            <image:title>Arthroskopie-Chirurgie</image:title>
+        </image:image>
+        <lastmod>2026-11-30</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.8</priority>
     </url>
@@ -360,7 +421,11 @@
         <xhtml:link rel="alternate" hreflang="de" href="https://drhiocalan.com/de/artroskopi-cerrahisi/" />
         <xhtml:link rel="alternate" hreflang="ar" href="https://drhiocalan.com/ar/artroskopi-cerrahisi/" />
         <xhtml:link rel="alternate" hreflang="x-default" href="https://drhiocalan.com/tr/artroskopi-cerrahisi/" />
-        <lastmod>2026-06-17</lastmod>
+        <image:image>
+            <image:loc>https://drhiocalan.com/page/artroskopi-cerrahisi/kart.webp</image:loc>
+            <image:title>جراحة المنظار المفصلي</image:title>
+        </image:image>
+        <lastmod>2026-11-30</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.8</priority>
     </url>
@@ -371,7 +436,11 @@
         <xhtml:link rel="alternate" hreflang="de" href="https://drhiocalan.com/de/kalca-ve-diz-protez-cerrahisi/" />
         <xhtml:link rel="alternate" hreflang="ar" href="https://drhiocalan.com/ar/kalca-ve-diz-protez-cerrahisi/" />
         <xhtml:link rel="alternate" hreflang="x-default" href="https://drhiocalan.com/tr/kalca-ve-diz-protez-cerrahisi/" />
-        <lastmod>2026-06-17</lastmod>
+        <image:image>
+            <image:loc>https://drhiocalan.com/page/kalca-ve-diz-protez-cerrahisi/kart.webp</image:loc>
+            <image:title>Kalça ve Diz Protez Cerrahisi</image:title>
+        </image:image>
+        <lastmod>2026-11-30</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.8</priority>
     </url>
@@ -382,7 +451,11 @@
         <xhtml:link rel="alternate" hreflang="de" href="https://drhiocalan.com/de/kalca-ve-diz-protez-cerrahisi/" />
         <xhtml:link rel="alternate" hreflang="ar" href="https://drhiocalan.com/ar/kalca-ve-diz-protez-cerrahisi/" />
         <xhtml:link rel="alternate" hreflang="x-default" href="https://drhiocalan.com/tr/kalca-ve-diz-protez-cerrahisi/" />
-        <lastmod>2026-06-17</lastmod>
+        <image:image>
+            <image:loc>https://drhiocalan.com/page/kalca-ve-diz-protez-cerrahisi/kart.webp</image:loc>
+            <image:title>Hip and Knee Replacement Surgery</image:title>
+        </image:image>
+        <lastmod>2026-11-30</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.8</priority>
     </url>
@@ -393,7 +466,11 @@
         <xhtml:link rel="alternate" hreflang="de" href="https://drhiocalan.com/de/kalca-ve-diz-protez-cerrahisi/" />
         <xhtml:link rel="alternate" hreflang="ar" href="https://drhiocalan.com/ar/kalca-ve-diz-protez-cerrahisi/" />
         <xhtml:link rel="alternate" hreflang="x-default" href="https://drhiocalan.com/tr/kalca-ve-diz-protez-cerrahisi/" />
-        <lastmod>2026-06-17</lastmod>
+        <image:image>
+            <image:loc>https://drhiocalan.com/page/kalca-ve-diz-protez-cerrahisi/kart.webp</image:loc>
+            <image:title>Hüft- und Knieprothesenchirurgie</image:title>
+        </image:image>
+        <lastmod>2026-11-30</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.8</priority>
     </url>
@@ -404,7 +481,11 @@
         <xhtml:link rel="alternate" hreflang="de" href="https://drhiocalan.com/de/kalca-ve-diz-protez-cerrahisi/" />
         <xhtml:link rel="alternate" hreflang="ar" href="https://drhiocalan.com/ar/kalca-ve-diz-protez-cerrahisi/" />
         <xhtml:link rel="alternate" hreflang="x-default" href="https://drhiocalan.com/tr/kalca-ve-diz-protez-cerrahisi/" />
-        <lastmod>2026-06-17</lastmod>
+        <image:image>
+            <image:loc>https://drhiocalan.com/page/kalca-ve-diz-protez-cerrahisi/kart.webp</image:loc>
+            <image:title>جراحة استبدال مفصل الورك والركبة</image:title>
+        </image:image>
+        <lastmod>2026-11-30</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.8</priority>
     </url>
@@ -415,7 +496,11 @@
         <xhtml:link rel="alternate" hreflang="de" href="https://drhiocalan.com/de/diyabetik-ayak-cerrahisi/" />
         <xhtml:link rel="alternate" hreflang="ar" href="https://drhiocalan.com/ar/diyabetik-ayak-cerrahisi/" />
         <xhtml:link rel="alternate" hreflang="x-default" href="https://drhiocalan.com/tr/diyabetik-ayak-cerrahisi/" />
-        <lastmod>2026-06-17</lastmod>
+        <image:image>
+            <image:loc>https://drhiocalan.com/page/diyabetik-ayak-cerrahisi/kart.webp</image:loc>
+            <image:title>Diyabetik Ayak Cerrahisi</image:title>
+        </image:image>
+        <lastmod>2026-11-30</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.8</priority>
     </url>
@@ -426,7 +511,11 @@
         <xhtml:link rel="alternate" hreflang="de" href="https://drhiocalan.com/de/diyabetik-ayak-cerrahisi/" />
         <xhtml:link rel="alternate" hreflang="ar" href="https://drhiocalan.com/ar/diyabetik-ayak-cerrahisi/" />
         <xhtml:link rel="alternate" hreflang="x-default" href="https://drhiocalan.com/tr/diyabetik-ayak-cerrahisi/" />
-        <lastmod>2026-06-17</lastmod>
+        <image:image>
+            <image:loc>https://drhiocalan.com/page/diyabetik-ayak-cerrahisi/kart.webp</image:loc>
+            <image:title>Diabetic Foot Surgery</image:title>
+        </image:image>
+        <lastmod>2026-11-30</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.8</priority>
     </url>
@@ -437,7 +526,11 @@
         <xhtml:link rel="alternate" hreflang="de" href="https://drhiocalan.com/de/diyabetik-ayak-cerrahisi/" />
         <xhtml:link rel="alternate" hreflang="ar" href="https://drhiocalan.com/ar/diyabetik-ayak-cerrahisi/" />
         <xhtml:link rel="alternate" hreflang="x-default" href="https://drhiocalan.com/tr/diyabetik-ayak-cerrahisi/" />
-        <lastmod>2026-06-17</lastmod>
+        <image:image>
+            <image:loc>https://drhiocalan.com/page/diyabetik-ayak-cerrahisi/kart.webp</image:loc>
+            <image:title>Diabetische Fußchirurgie</image:title>
+        </image:image>
+        <lastmod>2026-11-30</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.8</priority>
     </url>
@@ -448,7 +541,11 @@
         <xhtml:link rel="alternate" hreflang="de" href="https://drhiocalan.com/de/diyabetik-ayak-cerrahisi/" />
         <xhtml:link rel="alternate" hreflang="ar" href="https://drhiocalan.com/ar/diyabetik-ayak-cerrahisi/" />
         <xhtml:link rel="alternate" hreflang="x-default" href="https://drhiocalan.com/tr/diyabetik-ayak-cerrahisi/" />
-        <lastmod>2026-06-17</lastmod>
+        <image:image>
+            <image:loc>https://drhiocalan.com/page/diyabetik-ayak-cerrahisi/kart.webp</image:loc>
+            <image:title>جراحة القدم السكرية</image:title>
+        </image:image>
+        <lastmod>2026-11-30</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.8</priority>
     </url>
@@ -459,7 +556,11 @@
         <xhtml:link rel="alternate" hreflang="de" href="https://drhiocalan.com/de/deformite-cerrahisi/" />
         <xhtml:link rel="alternate" hreflang="ar" href="https://drhiocalan.com/ar/deformite-cerrahisi/" />
         <xhtml:link rel="alternate" hreflang="x-default" href="https://drhiocalan.com/tr/deformite-cerrahisi/" />
-        <lastmod>2026-06-17</lastmod>
+        <image:image>
+            <image:loc>https://drhiocalan.com/page/deformite-cerrahisi/kart.webp</image:loc>
+            <image:title>Deformite Cerrahisi</image:title>
+        </image:image>
+        <lastmod>2026-11-30</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.8</priority>
     </url>
@@ -470,7 +571,11 @@
         <xhtml:link rel="alternate" hreflang="de" href="https://drhiocalan.com/de/deformite-cerrahisi/" />
         <xhtml:link rel="alternate" hreflang="ar" href="https://drhiocalan.com/ar/deformite-cerrahisi/" />
         <xhtml:link rel="alternate" hreflang="x-default" href="https://drhiocalan.com/tr/deformite-cerrahisi/" />
-        <lastmod>2026-06-17</lastmod>
+        <image:image>
+            <image:loc>https://drhiocalan.com/page/deformite-cerrahisi/kart.webp</image:loc>
+            <image:title>Deformity Surgery</image:title>
+        </image:image>
+        <lastmod>2026-11-30</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.8</priority>
     </url>
@@ -481,7 +586,11 @@
         <xhtml:link rel="alternate" hreflang="de" href="https://drhiocalan.com/de/deformite-cerrahisi/" />
         <xhtml:link rel="alternate" hreflang="ar" href="https://drhiocalan.com/ar/deformite-cerrahisi/" />
         <xhtml:link rel="alternate" hreflang="x-default" href="https://drhiocalan.com/tr/deformite-cerrahisi/" />
-        <lastmod>2026-06-17</lastmod>
+        <image:image>
+            <image:loc>https://drhiocalan.com/page/deformite-cerrahisi/kart.webp</image:loc>
+            <image:title>Deformitätenchirurgie</image:title>
+        </image:image>
+        <lastmod>2026-11-30</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.8</priority>
     </url>
@@ -492,7 +601,11 @@
         <xhtml:link rel="alternate" hreflang="de" href="https://drhiocalan.com/de/deformite-cerrahisi/" />
         <xhtml:link rel="alternate" hreflang="ar" href="https://drhiocalan.com/ar/deformite-cerrahisi/" />
         <xhtml:link rel="alternate" hreflang="x-default" href="https://drhiocalan.com/tr/deformite-cerrahisi/" />
-        <lastmod>2026-06-17</lastmod>
+        <image:image>
+            <image:loc>https://drhiocalan.com/page/deformite-cerrahisi/kart.webp</image:loc>
+            <image:title>جراحة التشوهات</image:title>
+        </image:image>
+        <lastmod>2026-11-30</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.8</priority>
     </url>
@@ -503,7 +616,11 @@
         <xhtml:link rel="alternate" hreflang="de" href="https://drhiocalan.com/de/boy-uzatma-cerrahisi/" />
         <xhtml:link rel="alternate" hreflang="ar" href="https://drhiocalan.com/ar/boy-uzatma-cerrahisi/" />
         <xhtml:link rel="alternate" hreflang="x-default" href="https://drhiocalan.com/tr/boy-uzatma-cerrahisi/" />
-        <lastmod>2026-06-17</lastmod>
+        <image:image>
+            <image:loc>https://drhiocalan.com/page/boy-uzatma-cerrahisi/kart.webp</image:loc>
+            <image:title>Boy Uzatma Cerrahisi</image:title>
+        </image:image>
+        <lastmod>2026-11-30</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.8</priority>
     </url>
@@ -514,7 +631,11 @@
         <xhtml:link rel="alternate" hreflang="de" href="https://drhiocalan.com/de/boy-uzatma-cerrahisi/" />
         <xhtml:link rel="alternate" hreflang="ar" href="https://drhiocalan.com/ar/boy-uzatma-cerrahisi/" />
         <xhtml:link rel="alternate" hreflang="x-default" href="https://drhiocalan.com/tr/boy-uzatma-cerrahisi/" />
-        <lastmod>2026-06-17</lastmod>
+        <image:image>
+            <image:loc>https://drhiocalan.com/page/boy-uzatma-cerrahisi/kart.webp</image:loc>
+            <image:title>Limb Lengthening Surgery</image:title>
+        </image:image>
+        <lastmod>2026-11-30</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.8</priority>
     </url>
@@ -525,7 +646,11 @@
         <xhtml:link rel="alternate" hreflang="de" href="https://drhiocalan.com/de/boy-uzatma-cerrahisi/" />
         <xhtml:link rel="alternate" hreflang="ar" href="https://drhiocalan.com/ar/boy-uzatma-cerrahisi/" />
         <xhtml:link rel="alternate" hreflang="x-default" href="https://drhiocalan.com/tr/boy-uzatma-cerrahisi/" />
-        <lastmod>2026-06-17</lastmod>
+        <image:image>
+            <image:loc>https://drhiocalan.com/page/boy-uzatma-cerrahisi/kart.webp</image:loc>
+            <image:title>Beinverlängerungschirurgie</image:title>
+        </image:image>
+        <lastmod>2026-11-30</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.8</priority>
     </url>
@@ -536,51 +661,11 @@
         <xhtml:link rel="alternate" hreflang="de" href="https://drhiocalan.com/de/boy-uzatma-cerrahisi/" />
         <xhtml:link rel="alternate" hreflang="ar" href="https://drhiocalan.com/ar/boy-uzatma-cerrahisi/" />
         <xhtml:link rel="alternate" hreflang="x-default" href="https://drhiocalan.com/tr/boy-uzatma-cerrahisi/" />
-        <lastmod>2026-06-17</lastmod>
-        <changefreq>monthly</changefreq>
-        <priority>0.8</priority>
-    </url>
-    <url>
-        <loc>https://drhiocalan.com/tr/ozgecmis/</loc>
-        <xhtml:link rel="alternate" hreflang="tr" href="https://drhiocalan.com/tr/ozgecmis/" />
-        <xhtml:link rel="alternate" hreflang="en" href="https://drhiocalan.com/en/ozgecmis/" />
-        <xhtml:link rel="alternate" hreflang="de" href="https://drhiocalan.com/de/ozgecmis/" />
-        <xhtml:link rel="alternate" hreflang="ar" href="https://drhiocalan.com/ar/ozgecmis/" />
-        <xhtml:link rel="alternate" hreflang="x-default" href="https://drhiocalan.com/tr/ozgecmis/" />
-        <lastmod>2026-06-17</lastmod>
-        <changefreq>monthly</changefreq>
-        <priority>0.8</priority>
-    </url>
-    <url>
-        <loc>https://drhiocalan.com/en/ozgecmis/</loc>
-        <xhtml:link rel="alternate" hreflang="tr" href="https://drhiocalan.com/tr/ozgecmis/" />
-        <xhtml:link rel="alternate" hreflang="en" href="https://drhiocalan.com/en/ozgecmis/" />
-        <xhtml:link rel="alternate" hreflang="de" href="https://drhiocalan.com/de/ozgecmis/" />
-        <xhtml:link rel="alternate" hreflang="ar" href="https://drhiocalan.com/ar/ozgecmis/" />
-        <xhtml:link rel="alternate" hreflang="x-default" href="https://drhiocalan.com/tr/ozgecmis/" />
-        <lastmod>2026-06-17</lastmod>
-        <changefreq>monthly</changefreq>
-        <priority>0.8</priority>
-    </url>
-    <url>
-        <loc>https://drhiocalan.com/de/ozgecmis/</loc>
-        <xhtml:link rel="alternate" hreflang="tr" href="https://drhiocalan.com/tr/ozgecmis/" />
-        <xhtml:link rel="alternate" hreflang="en" href="https://drhiocalan.com/en/ozgecmis/" />
-        <xhtml:link rel="alternate" hreflang="de" href="https://drhiocalan.com/de/ozgecmis/" />
-        <xhtml:link rel="alternate" hreflang="ar" href="https://drhiocalan.com/ar/ozgecmis/" />
-        <xhtml:link rel="alternate" hreflang="x-default" href="https://drhiocalan.com/tr/ozgecmis/" />
-        <lastmod>2026-06-17</lastmod>
-        <changefreq>monthly</changefreq>
-        <priority>0.8</priority>
-    </url>
-    <url>
-        <loc>https://drhiocalan.com/ar/ozgecmis/</loc>
-        <xhtml:link rel="alternate" hreflang="tr" href="https://drhiocalan.com/tr/ozgecmis/" />
-        <xhtml:link rel="alternate" hreflang="en" href="https://drhiocalan.com/en/ozgecmis/" />
-        <xhtml:link rel="alternate" hreflang="de" href="https://drhiocalan.com/de/ozgecmis/" />
-        <xhtml:link rel="alternate" hreflang="ar" href="https://drhiocalan.com/ar/ozgecmis/" />
-        <xhtml:link rel="alternate" hreflang="x-default" href="https://drhiocalan.com/tr/ozgecmis/" />
-        <lastmod>2026-06-17</lastmod>
+        <image:image>
+            <image:loc>https://drhiocalan.com/page/boy-uzatma-cerrahisi/kart.webp</image:loc>
+            <image:title>جراحة إطالة القامة</image:title>
+        </image:image>
+        <lastmod>2026-11-30</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.8</priority>
     </url>
@@ -591,7 +676,7 @@
         <xhtml:link rel="alternate" hreflang="de" href="https://drhiocalan.com/de/misyon/" />
         <xhtml:link rel="alternate" hreflang="ar" href="https://drhiocalan.com/ar/misyon/" />
         <xhtml:link rel="alternate" hreflang="x-default" href="https://drhiocalan.com/tr/misyon/" />
-        <lastmod>2026-06-17</lastmod>
+        <lastmod>2026-11-30</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.8</priority>
     </url>
@@ -602,7 +687,7 @@
         <xhtml:link rel="alternate" hreflang="de" href="https://drhiocalan.com/de/misyon/" />
         <xhtml:link rel="alternate" hreflang="ar" href="https://drhiocalan.com/ar/misyon/" />
         <xhtml:link rel="alternate" hreflang="x-default" href="https://drhiocalan.com/tr/misyon/" />
-        <lastmod>2026-06-17</lastmod>
+        <lastmod>2026-11-30</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.8</priority>
     </url>
@@ -613,7 +698,7 @@
         <xhtml:link rel="alternate" hreflang="de" href="https://drhiocalan.com/de/misyon/" />
         <xhtml:link rel="alternate" hreflang="ar" href="https://drhiocalan.com/ar/misyon/" />
         <xhtml:link rel="alternate" hreflang="x-default" href="https://drhiocalan.com/tr/misyon/" />
-        <lastmod>2026-06-17</lastmod>
+        <lastmod>2026-11-30</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.8</priority>
     </url>
@@ -624,7 +709,7 @@
         <xhtml:link rel="alternate" hreflang="de" href="https://drhiocalan.com/de/misyon/" />
         <xhtml:link rel="alternate" hreflang="ar" href="https://drhiocalan.com/ar/misyon/" />
         <xhtml:link rel="alternate" hreflang="x-default" href="https://drhiocalan.com/tr/misyon/" />
-        <lastmod>2026-06-17</lastmod>
+        <lastmod>2026-11-30</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.8</priority>
     </url>
@@ -635,7 +720,7 @@
         <xhtml:link rel="alternate" hreflang="de" href="https://drhiocalan.com/de/vizyon/" />
         <xhtml:link rel="alternate" hreflang="ar" href="https://drhiocalan.com/ar/vizyon/" />
         <xhtml:link rel="alternate" hreflang="x-default" href="https://drhiocalan.com/tr/vizyon/" />
-        <lastmod>2026-06-17</lastmod>
+        <lastmod>2026-11-30</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.8</priority>
     </url>
@@ -646,7 +731,7 @@
         <xhtml:link rel="alternate" hreflang="de" href="https://drhiocalan.com/de/vizyon/" />
         <xhtml:link rel="alternate" hreflang="ar" href="https://drhiocalan.com/ar/vizyon/" />
         <xhtml:link rel="alternate" hreflang="x-default" href="https://drhiocalan.com/tr/vizyon/" />
-        <lastmod>2026-06-17</lastmod>
+        <lastmod>2026-11-30</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.8</priority>
     </url>
@@ -657,7 +742,7 @@
         <xhtml:link rel="alternate" hreflang="de" href="https://drhiocalan.com/de/vizyon/" />
         <xhtml:link rel="alternate" hreflang="ar" href="https://drhiocalan.com/ar/vizyon/" />
         <xhtml:link rel="alternate" hreflang="x-default" href="https://drhiocalan.com/tr/vizyon/" />
-        <lastmod>2026-06-17</lastmod>
+        <lastmod>2026-11-30</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.8</priority>
     </url>
@@ -668,7 +753,7 @@
         <xhtml:link rel="alternate" hreflang="de" href="https://drhiocalan.com/de/vizyon/" />
         <xhtml:link rel="alternate" hreflang="ar" href="https://drhiocalan.com/ar/vizyon/" />
         <xhtml:link rel="alternate" hreflang="x-default" href="https://drhiocalan.com/tr/vizyon/" />
-        <lastmod>2026-06-17</lastmod>
+        <lastmod>2026-11-30</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.8</priority>
     </url>
@@ -679,7 +764,7 @@
         <xhtml:link rel="alternate" hreflang="de" href="https://drhiocalan.com/de/kalite-politikamiz/" />
         <xhtml:link rel="alternate" hreflang="ar" href="https://drhiocalan.com/ar/kalite-politikamiz/" />
         <xhtml:link rel="alternate" hreflang="x-default" href="https://drhiocalan.com/tr/kalite-politikamiz/" />
-        <lastmod>2026-06-17</lastmod>
+        <lastmod>2026-11-30</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.8</priority>
     </url>
@@ -690,7 +775,7 @@
         <xhtml:link rel="alternate" hreflang="de" href="https://drhiocalan.com/de/kalite-politikamiz/" />
         <xhtml:link rel="alternate" hreflang="ar" href="https://drhiocalan.com/ar/kalite-politikamiz/" />
         <xhtml:link rel="alternate" hreflang="x-default" href="https://drhiocalan.com/tr/kalite-politikamiz/" />
-        <lastmod>2026-06-17</lastmod>
+        <lastmod>2026-11-30</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.8</priority>
     </url>
@@ -701,7 +786,7 @@
         <xhtml:link rel="alternate" hreflang="de" href="https://drhiocalan.com/de/kalite-politikamiz/" />
         <xhtml:link rel="alternate" hreflang="ar" href="https://drhiocalan.com/ar/kalite-politikamiz/" />
         <xhtml:link rel="alternate" hreflang="x-default" href="https://drhiocalan.com/tr/kalite-politikamiz/" />
-        <lastmod>2026-06-17</lastmod>
+        <lastmod>2026-11-30</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.8</priority>
     </url>
@@ -712,7 +797,7 @@
         <xhtml:link rel="alternate" hreflang="de" href="https://drhiocalan.com/de/kalite-politikamiz/" />
         <xhtml:link rel="alternate" hreflang="ar" href="https://drhiocalan.com/ar/kalite-politikamiz/" />
         <xhtml:link rel="alternate" hreflang="x-default" href="https://drhiocalan.com/tr/kalite-politikamiz/" />
-        <lastmod>2026-06-17</lastmod>
+        <lastmod>2026-11-30</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.8</priority>
     </url>
@@ -723,7 +808,7 @@
         <xhtml:link rel="alternate" hreflang="de" href="https://drhiocalan.com/de/gizlilik-politikasi/" />
         <xhtml:link rel="alternate" hreflang="ar" href="https://drhiocalan.com/ar/gizlilik-politikasi/" />
         <xhtml:link rel="alternate" hreflang="x-default" href="https://drhiocalan.com/tr/gizlilik-politikasi/" />
-        <lastmod>2026-06-17</lastmod>
+        <lastmod>2026-06-06</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.8</priority>
     </url>
@@ -734,7 +819,7 @@
         <xhtml:link rel="alternate" hreflang="de" href="https://drhiocalan.com/de/gizlilik-politikasi/" />
         <xhtml:link rel="alternate" hreflang="ar" href="https://drhiocalan.com/ar/gizlilik-politikasi/" />
         <xhtml:link rel="alternate" hreflang="x-default" href="https://drhiocalan.com/tr/gizlilik-politikasi/" />
-        <lastmod>2026-06-17</lastmod>
+        <lastmod>2026-06-06</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.8</priority>
     </url>
@@ -745,7 +830,7 @@
         <xhtml:link rel="alternate" hreflang="de" href="https://drhiocalan.com/de/gizlilik-politikasi/" />
         <xhtml:link rel="alternate" hreflang="ar" href="https://drhiocalan.com/ar/gizlilik-politikasi/" />
         <xhtml:link rel="alternate" hreflang="x-default" href="https://drhiocalan.com/tr/gizlilik-politikasi/" />
-        <lastmod>2026-06-17</lastmod>
+        <lastmod>2026-06-06</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.8</priority>
     </url>
@@ -756,7 +841,7 @@
         <xhtml:link rel="alternate" hreflang="de" href="https://drhiocalan.com/de/gizlilik-politikasi/" />
         <xhtml:link rel="alternate" hreflang="ar" href="https://drhiocalan.com/ar/gizlilik-politikasi/" />
         <xhtml:link rel="alternate" hreflang="x-default" href="https://drhiocalan.com/tr/gizlilik-politikasi/" />
-        <lastmod>2026-06-17</lastmod>
+        <lastmod>2026-06-06</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.8</priority>
     </url>
@@ -767,7 +852,7 @@
         <xhtml:link rel="alternate" hreflang="de" href="https://drhiocalan.com/de/kisisel-veriler/" />
         <xhtml:link rel="alternate" hreflang="ar" href="https://drhiocalan.com/ar/kisisel-veriler/" />
         <xhtml:link rel="alternate" hreflang="x-default" href="https://drhiocalan.com/tr/kisisel-veriler/" />
-        <lastmod>2026-06-17</lastmod>
+        <lastmod>2026-11-30</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.8</priority>
     </url>
@@ -778,7 +863,7 @@
         <xhtml:link rel="alternate" hreflang="de" href="https://drhiocalan.com/de/kisisel-veriler/" />
         <xhtml:link rel="alternate" hreflang="ar" href="https://drhiocalan.com/ar/kisisel-veriler/" />
         <xhtml:link rel="alternate" hreflang="x-default" href="https://drhiocalan.com/tr/kisisel-veriler/" />
-        <lastmod>2026-06-17</lastmod>
+        <lastmod>2026-11-30</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.8</priority>
     </url>
@@ -789,7 +874,7 @@
         <xhtml:link rel="alternate" hreflang="de" href="https://drhiocalan.com/de/kisisel-veriler/" />
         <xhtml:link rel="alternate" hreflang="ar" href="https://drhiocalan.com/ar/kisisel-veriler/" />
         <xhtml:link rel="alternate" hreflang="x-default" href="https://drhiocalan.com/tr/kisisel-veriler/" />
-        <lastmod>2026-06-17</lastmod>
+        <lastmod>2026-11-30</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.8</priority>
     </url>
@@ -800,7 +885,7 @@
         <xhtml:link rel="alternate" hreflang="de" href="https://drhiocalan.com/de/kisisel-veriler/" />
         <xhtml:link rel="alternate" hreflang="ar" href="https://drhiocalan.com/ar/kisisel-veriler/" />
         <xhtml:link rel="alternate" hreflang="x-default" href="https://drhiocalan.com/tr/kisisel-veriler/" />
-        <lastmod>2026-06-17</lastmod>
+        <lastmod>2026-11-30</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.8</priority>
     </url>
@@ -811,7 +896,7 @@
         <xhtml:link rel="alternate" hreflang="de" href="https://drhiocalan.com/de/kullanici-haklari/" />
         <xhtml:link rel="alternate" hreflang="ar" href="https://drhiocalan.com/ar/kullanici-haklari/" />
         <xhtml:link rel="alternate" hreflang="x-default" href="https://drhiocalan.com/tr/kullanici-haklari/" />
-        <lastmod>2026-06-17</lastmod>
+        <lastmod>2026-06-06</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.8</priority>
     </url>
@@ -822,7 +907,7 @@
         <xhtml:link rel="alternate" hreflang="de" href="https://drhiocalan.com/de/kullanici-haklari/" />
         <xhtml:link rel="alternate" hreflang="ar" href="https://drhiocalan.com/ar/kullanici-haklari/" />
         <xhtml:link rel="alternate" hreflang="x-default" href="https://drhiocalan.com/tr/kullanici-haklari/" />
-        <lastmod>2026-06-17</lastmod>
+        <lastmod>2026-06-06</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.8</priority>
     </url>
@@ -833,7 +918,7 @@
         <xhtml:link rel="alternate" hreflang="de" href="https://drhiocalan.com/de/kullanici-haklari/" />
         <xhtml:link rel="alternate" hreflang="ar" href="https://drhiocalan.com/ar/kullanici-haklari/" />
         <xhtml:link rel="alternate" hreflang="x-default" href="https://drhiocalan.com/tr/kullanici-haklari/" />
-        <lastmod>2026-06-17</lastmod>
+        <lastmod>2026-06-06</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.8</priority>
     </url>
@@ -844,7 +929,7 @@
         <xhtml:link rel="alternate" hreflang="de" href="https://drhiocalan.com/de/kullanici-haklari/" />
         <xhtml:link rel="alternate" hreflang="ar" href="https://drhiocalan.com/ar/kullanici-haklari/" />
         <xhtml:link rel="alternate" hreflang="x-default" href="https://drhiocalan.com/tr/kullanici-haklari/" />
-        <lastmod>2026-06-17</lastmod>
+        <lastmod>2026-06-06</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.8</priority>
     </url>
@@ -855,7 +940,7 @@
         <xhtml:link rel="alternate" hreflang="de" href="https://drhiocalan.com/de/yasal-uyari/" />
         <xhtml:link rel="alternate" hreflang="ar" href="https://drhiocalan.com/ar/yasal-uyari/" />
         <xhtml:link rel="alternate" hreflang="x-default" href="https://drhiocalan.com/tr/yasal-uyari/" />
-        <lastmod>2026-06-17</lastmod>
+        <lastmod>2026-11-30</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.8</priority>
     </url>
@@ -866,7 +951,7 @@
         <xhtml:link rel="alternate" hreflang="de" href="https://drhiocalan.com/de/yasal-uyari/" />
         <xhtml:link rel="alternate" hreflang="ar" href="https://drhiocalan.com/ar/yasal-uyari/" />
         <xhtml:link rel="alternate" hreflang="x-default" href="https://drhiocalan.com/tr/yasal-uyari/" />
-        <lastmod>2026-06-17</lastmod>
+        <lastmod>2026-11-30</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.8</priority>
     </url>
@@ -877,7 +962,7 @@
         <xhtml:link rel="alternate" hreflang="de" href="https://drhiocalan.com/de/yasal-uyari/" />
         <xhtml:link rel="alternate" hreflang="ar" href="https://drhiocalan.com/ar/yasal-uyari/" />
         <xhtml:link rel="alternate" hreflang="x-default" href="https://drhiocalan.com/tr/yasal-uyari/" />
-        <lastmod>2026-06-17</lastmod>
+        <lastmod>2026-11-30</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.8</priority>
     </url>
@@ -888,7 +973,51 @@
         <xhtml:link rel="alternate" hreflang="de" href="https://drhiocalan.com/de/yasal-uyari/" />
         <xhtml:link rel="alternate" hreflang="ar" href="https://drhiocalan.com/ar/yasal-uyari/" />
         <xhtml:link rel="alternate" hreflang="x-default" href="https://drhiocalan.com/tr/yasal-uyari/" />
-        <lastmod>2026-06-17</lastmod>
+        <lastmod>2026-11-30</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.8</priority>
+    </url>
+    <url>
+        <loc>https://drhiocalan.com/tr/cerez-politikasi/</loc>
+        <xhtml:link rel="alternate" hreflang="tr" href="https://drhiocalan.com/tr/cerez-politikasi/" />
+        <xhtml:link rel="alternate" hreflang="en" href="https://drhiocalan.com/en/cerez-politikasi/" />
+        <xhtml:link rel="alternate" hreflang="de" href="https://drhiocalan.com/de/cerez-politikasi/" />
+        <xhtml:link rel="alternate" hreflang="ar" href="https://drhiocalan.com/ar/cerez-politikasi/" />
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://drhiocalan.com/tr/cerez-politikasi/" />
+        <lastmod>2026-11-02</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.8</priority>
+    </url>
+    <url>
+        <loc>https://drhiocalan.com/en/cerez-politikasi/</loc>
+        <xhtml:link rel="alternate" hreflang="tr" href="https://drhiocalan.com/tr/cerez-politikasi/" />
+        <xhtml:link rel="alternate" hreflang="en" href="https://drhiocalan.com/en/cerez-politikasi/" />
+        <xhtml:link rel="alternate" hreflang="de" href="https://drhiocalan.com/de/cerez-politikasi/" />
+        <xhtml:link rel="alternate" hreflang="ar" href="https://drhiocalan.com/ar/cerez-politikasi/" />
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://drhiocalan.com/tr/cerez-politikasi/" />
+        <lastmod>2026-11-02</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.8</priority>
+    </url>
+    <url>
+        <loc>https://drhiocalan.com/de/cerez-politikasi/</loc>
+        <xhtml:link rel="alternate" hreflang="tr" href="https://drhiocalan.com/tr/cerez-politikasi/" />
+        <xhtml:link rel="alternate" hreflang="en" href="https://drhiocalan.com/en/cerez-politikasi/" />
+        <xhtml:link rel="alternate" hreflang="de" href="https://drhiocalan.com/de/cerez-politikasi/" />
+        <xhtml:link rel="alternate" hreflang="ar" href="https://drhiocalan.com/ar/cerez-politikasi/" />
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://drhiocalan.com/tr/cerez-politikasi/" />
+        <lastmod>2026-11-02</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.8</priority>
+    </url>
+    <url>
+        <loc>https://drhiocalan.com/ar/cerez-politikasi/</loc>
+        <xhtml:link rel="alternate" hreflang="tr" href="https://drhiocalan.com/tr/cerez-politikasi/" />
+        <xhtml:link rel="alternate" hreflang="en" href="https://drhiocalan.com/en/cerez-politikasi/" />
+        <xhtml:link rel="alternate" hreflang="de" href="https://drhiocalan.com/de/cerez-politikasi/" />
+        <xhtml:link rel="alternate" hreflang="ar" href="https://drhiocalan.com/ar/cerez-politikasi/" />
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://drhiocalan.com/tr/cerez-politikasi/" />
+        <lastmod>2026-11-02</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.8</priority>
     </url>

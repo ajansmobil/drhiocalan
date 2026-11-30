@@ -14,7 +14,20 @@
         "activecolor": "#FFFBEB",
         "clinical": "#0D9488",
         "clinicalDark": "#0F766E",
-        "line": "rgba(28, 25, 23, 0.09)"
+        "line": "rgba(28, 25, 23, 0.09)",
+        "logosize": "200px",
+        "aria_lang": {
+          "tr": "Dil seçimi",
+          "en": "Language selection"
+        },
+        "aria_nav": {
+          "tr": "Ana menü",
+          "en": "Main menu"
+        },
+        "aria_toggle": {
+          "tr": "Menüyü aç/kapat",
+          "en": "Toggle menu"
+        }
       },
       "version": "1.0.0",
       "icon": "menu",
@@ -40,7 +53,17 @@
         "btnbg": "#B45309",
         "border_radius": "10px",
         "bgcolor": "#134E4A",
-        "layout": ""
+        "layout": "",
+        "prevLabel": {
+          "tr": "Önceki slayt",
+          "en": "Previous slide",
+          "ar": "الشريحة السابقة"
+        },
+        "nextLabel": {
+          "tr": "Sonraki slayt",
+          "en": "Next slide",
+          "ar": "الشريحة التالية"
+        }
       },
       "version": "1.0.0",
       "icon": "view_carousel",
@@ -289,7 +312,17 @@
         "avatar": "agent.png",
         "advanced_features": true,
         "custom_functions": true,
-        "advanced_integration": true
+        "advanced_integration": true,
+        "bgcolor": "#1e3046",
+        "imgwidth": "250px",
+        "aria_nav": {
+          "tr": "Alt menü",
+          "en": "Footer menu"
+        },
+        "aria_social": {
+          "tr": "Sosyal medya",
+          "en": "Social media"
+        }
       },
       "data": [],
       "version": "1.0.0",
@@ -310,7 +343,9 @@
           "de": "Kontaktieren Sie uns",
           "ar": "اتصل بنا"
         },
-        "margin": "30px 0px 30px 0px"
+        "margin": "30px 0px 30px 0px",
+        "stil": "",
+        "linkcolor": "#1B3A6B"
       },
       "data": [
         {
@@ -319,12 +354,38 @@
           "url": "tel:+905336437427"
         },
         {
+          "icon": "call",
+          "text": "0324 336 96 96",
+          "url": "tel:+903243369696"
+        },
+        {
+          "icon": "phone",
+          "text": "0543 336 96 96",
+          "url": "tel:+905433369696"
+        },
+        {
           "icon": "email",
           "text": "drhalilocalan@gmail.com"
         },
         {
           "icon": "map",
-          "text": "25 Aralık Mah. Tüfekçi Yusuf Bulvarı No: 98 Özel Deva Hastanesi Şahinbey/Gaziantep"
+          "text": {
+            "ar": "مستشفى مرسين سو الخاص، İhsaniye Mah. Sait Çiftçi Cad. No: 32/A Akdeniz/Mersin",
+            "de": "Privatkrankenhaus Mersin Su, İhsaniye Mah. Sait Çiftçi Cad. No: 32/A Akdeniz/Mersin",
+            "en": "Private Mersin Su Hospital, İhsaniye Mah. Sait Çiftçi Cad. No: 32/A Akdeniz/Mersin",
+            "tr": "Özel Mersin Su Hastanesi, İhsaniye Mah. Sait Çiftçi Cad. No: 32/A Akdeniz/Mersin"
+          },
+          "url": "https://www.google.com/maps/search/?api=1&query=36.8078613,34.6183395"
+        },
+        {
+          "icon": "calendar_month",
+          "text": {
+            "ar": "الملف على DoktorTakvimi",
+            "de": "DoktorTakvimi-Profil",
+            "en": "DoktorTakvimi profile",
+            "tr": "DoktorTakvimi profili"
+          },
+          "url": "https://www.doktortakvimi.com/profil/halil-ibrahim-ocalan"
         }
       ],
       "version": "1.0.0",
@@ -340,10 +401,29 @@
       "desing": {
         "height": "200",
         "opacity": "0.5",
-        "backgroundcolor": "#fff",
+        "backgroundcolor": "#ffffff",
         "color": "#134E4A",
         "img": "map.png",
-        "externalUrl": ""
+        "externalUrl": "",
+        "stil": "",
+        "address": "",
+        "phone": "",
+        "email": "",
+        "badgeText": {
+          "tr": "Konumumuz",
+          "en": "Our Location",
+          "ar": "موقعنا"
+        },
+        "infoTitle": {
+          "tr": "Bize Ulaşın",
+          "en": "Contact Us",
+          "ar": "اتصل بنا"
+        },
+        "directions": {
+          "tr": "Yol tarifi al",
+          "en": "Get directions",
+          "ar": "احصل على الاتجاهات"
+        }
       },
       "version": "1.0.0",
       "icon": "map"
@@ -377,7 +457,12 @@
         "color": "#FAFAF9",
         "bgcolor": "#292524",
         "img": "",
-        "imgwidth": "250px"
+        "imgwidth": "250px",
+        "stil": "",
+        "showlang": false,
+        "showsocial": true,
+        "social": [],
+        "langcolor": ""
       },
       "data": [],
       "version": "1.0.0",
@@ -399,6 +484,29 @@
         "accent": "#F59E0B",
         "desc-size": "14px"
       }
+    },
+    {
+      "name": "Page Desing 2",
+      "desing": {
+        "height": "100",
+        "opacity": "0.5",
+        "font-size": "50",
+        "backgroundcolor": "#000",
+        "textcolor": "#fff",
+        "category": "page"
+      },
+      "category": "page",
+      "description": "Page Desing 2 modülü. 2 farklı web projesinde kullanılmaktadır. İçerik sunumu ve görsel düzenleme için tasarlanmıştır.",
+      "veri": {
+        "statik": true,
+        "dinamik": false,
+        "kaynak": "desing/data"
+      },
+      "id": "97ql1p",
+      "path": "page-text",
+      "local": "body",
+      "data": [],
+      "index": 11
     }
   ]
 }

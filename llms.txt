@@ -1,0 +1,34 @@
+# DR. Halil Öcalan
+
+> Op. Dr. Halil İbrahim Öçalan - Ortopedi ve Travmatoloji Uzmanı. Gaziantep'te profesyonel ortopedik tedavi, travma cerrahisi, spor cerrahisi, protez cerrahisi ve daha fazla konuda uzman hizmet.
+
+Web: https://drhiocalan.com/tr/ · Diller: tr, en, de, ar (varsayilan: tr)
+
+## Sayfalar
+- [DR. Halil Öcalan](https://drhiocalan.com/tr/): Op.
+- [Op. Dr. Halil İbrahim Öçalan](https://drhiocalan.com/tr/ozgecmis/): Op.
+- [Tedaviler ve Uygulamalar](https://drhiocalan.com/tr/tedaviler-ve-uygulamalar/): Op.
+- [İletişim](https://drhiocalan.com/tr/iletisim/): Op.
+- [Özgeçmiş](https://drhiocalan.com/tr/ozgecmis/): Op.
+- [Misyon](https://drhiocalan.com/tr/misyon/): Hastalarımıza en kaliteli ortopedik sağlık hizmetini sunmak; travma, spor cerrahisi, protez ve el cerrahisinde güvenilir, bilimsel tedavi.
+- [Vizyon](https://drhiocalan.com/tr/vizyon/): Gaziantep ve bölgede ortopedi alanında güncel cerrahi tekniklerle referans hekim olmak; hasta odaklı sürekli gelişim.
+- [Kalite Politikamız](https://drhiocalan.com/tr/kalite-politikamiz/): Hasta güvenliği, kılavuz uyumu, enfeksiyon kontrolü ve geri bildirimle ortopedi hizmetlerinde sürekli iyileştirme.
+- [Gizlilik Politikası](https://drhiocalan.com/tr/gizlilik-politikasi/): drhiocalan.com: kişisel verilerin toplanması, işlenme amaçları, saklama, güvenlik ve çerezler — gizlilik özeti.
+- [Kişisel Veriler](https://drhiocalan.com/tr/kisisel-veriler/): KVKK kapsamında veri sorumlusu, işleme amaçları, hukuki sebepler, saklama ve güvenlik — kişisel veri bilgilendirmesi.
+- [Kullanıcı Hakları](https://drhiocalan.com/tr/kullanici-haklari/): KVKK md.
+- [Yasal Uyarı](https://drhiocalan.com/tr/yasal-uyari/): Site kullanım koşulları, tıbbi bilgilendirme sınırı, fikri mülkiyet ve sorumluluk reddi — yasal uyarı.
+- [Çerez Politikası](https://drhiocalan.com/tr/cerez-politikasi/): Bu politika, DR.
+
+## Urunler
+- [Travma Cerrahisi](https://drhiocalan.com/tr/travma-cerrahisi/): Travma cerrahisi: kırık, çıkık, bağ yaralanmaları ve yumuşak doku hasarlarının cerrahi ve cerrahi dışı tedavisi.
+- [El Cerrahisi ve Mikrocerrahi](https://drhiocalan.com/tr/el-cerrahisi-ve-mikrocerrahi/): El cerrahisi ve mikrocerrahi: el, bilek ve ön kol bölgesinde oluşan hastalık, yaralanma ve doğumsal sorunların ileri cerrahi tedavisi.
+- [Spor Cerrahisi](https://drhiocalan.com/tr/spor-cerrahisi/): Spor cerrahisi: kas, bağ, tendon ve eklem yaralanmalarının tanı ve tedavisi.
+- [Artroskopi Cerrahisi](https://drhiocalan.com/tr/artroskopi-cerrahisi/): Omuz, diz ve ayak bileği artroskopi cerrahisi: eklem hastalıklarının kapalı yöntemle tanı ve tedavisi.
+- [Kalça ve Diz Protez Cerrahisi](https://drhiocalan.com/tr/kalca-ve-diz-protez-cerrahisi/): Kalça ve diz protez cerrahisi: ileri derecede eklem hasarı ve kireçlenmede yapay eklem uygulaması.
+- [Diyabetik Ayak Cerrahisi](https://drhiocalan.com/tr/diyabetik-ayak-cerrahisi/): Diyabetik ayak cerrahisi: diyabete bağlı ayak yaraları, enfeksiyonlar ve doku hasarlarının cerrahi tedavisi.
+- [Deformite Cerrahisi](https://drhiocalan.com/tr/deformite-cerrahisi/): Deformite cerrahisi: kemik ve eklemlerdeki şekil bozukluklarının cerrahi düzeltilmesi.
+- [Boy Uzatma Cerrahisi](https://drhiocalan.com/tr/boy-uzatma-cerrahisi/): Boy uzatma cerrahisi: kemiklerin kontrollü uzatılması ile bacak kısalıkları ve boy eşitsizliklerinin tedavisi.
+
+## Diger
+- [sitemap.xml](https://drhiocalan.com/sitemap.xml): tum URL listesi
+- [llms-full.txt](https://drhiocalan.com/llms-full.txt): sayfa govdeleri duz metin

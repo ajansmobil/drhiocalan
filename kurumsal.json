@@ -204,6 +204,33 @@
         "de": "Nutzungsbedingungen, Grenzen medizinischer Information, Haftungsausschluss.",
         "ar": "شروط الاستخدام وحدود المعلومات الطبية وإخلاء المسؤولية."
       }
+    },
+    {
+      "id": "cerez-politikasi",
+      "name": {
+        "tr": "Çerez Politikası",
+        "en": "Cookie Policy",
+        "de": "Cookie-Richtlinie",
+        "ar": "سياسة ملفات تعريف الارتباط"
+      },
+      "description": {
+        "tr": "Bu politika, DR. Halil Öcalan tarafından işletilen drhiocalan.com internet sitesinde kullanılan çerezleri, bunların hangi amaçlarla kullanıldığını ve…",
+        "en": "Which cookies are used on this website, for what purposes, and how you can manage your preferences.",
+        "de": "Welche Cookies auf dieser Website verwendet werden, zu welchen Zwecken und wie Sie Ihre Einstellungen verwalten können.",
+        "ar": "ما هي ملفات تعريف الارتباط المستخدمة في هذا الموقع، ولأي أغراض، وكيف يمكنكم إدارة تفضيلاتكم."
+      },
+      "path": "cerez-politikasi",
+      "icon": "cookie",
+      "category": "",
+      "status": "play",
+      "desing": {
+        "header": [],
+        "body": [
+          "97ql1p"
+        ],
+        "footer": []
+      },
+      "index": 8
     }
   ],
   "index": 2,
@@ -214,5 +241,7 @@
     ],
     "footer": []
   },
-  "modulestatus": {}
+  "modulestatus": {
+    "detail": true
+  }
 }

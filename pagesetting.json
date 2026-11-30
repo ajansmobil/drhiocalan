@@ -46,6 +46,11 @@
           "tp5jo4"
         ],
         "footer": []
+      },
+      "modulestatus": {
+        "page": true,
+        "body": true,
+        "detail": true
       }
     }
   ]
