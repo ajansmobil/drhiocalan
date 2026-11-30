@@ -265,6 +265,11 @@
           "externalUrl": "https://wa.me/905336437427",
           "img": "/src/icon/whatsapp.png",
           "name": "WhatsApp"
+        },
+        {
+          "externalUrl": "https://www.doktortakvimi.com/profil/halil-ibrahim-ocalan",
+          "img": "/img/w8sz96/doktortakvimi.png",
+          "name": "DoktorTakvimi"
         }
       ],
       "version": "1.0.0",
