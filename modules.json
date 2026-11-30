@@ -247,24 +247,24 @@
       },
       "data": [
         {
+          "externalUrl": "https://www.facebook.com/profile.php?id=61587664775520#",
           "img": "/src/icon/facebook.png",
-          "name": "Facebook",
-          "externalUrl": "https://www.facebook.com/profile.php?id=61587664775520#"
+          "name": "Facebook"
         },
         {
+          "externalUrl": "https://www.instagram.com/drhiocalan",
           "img": "/src/icon/instagram.png",
-          "name": "Instagram",
-          "externalUrl": "https://www.instagram.com/gazianteportopedi"
+          "name": "Instagram"
         },
         {
+          "externalUrl": "https://www.youtube.com/@OrtopediGaziantep",
           "img": "/src/icon/youtube.png",
-          "name": "YouTube",
-          "externalUrl": "https://www.youtube.com/@OrtopediGaziantep"
+          "name": "YouTube"
         },
         {
+          "externalUrl": "https://wa.me/905336437427",
           "img": "/src/icon/whatsapp.png",
-          "name": "WhatsApp",
-          "externalUrl": "https://wa.me/905336437427"
+          "name": "WhatsApp"
         }
       ],
       "version": "1.0.0",
